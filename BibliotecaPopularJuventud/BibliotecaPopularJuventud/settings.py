@@ -41,15 +41,15 @@ DJANGO_APPS = [
 
 LOCAL_APPS = [
     'apps.libro',
-    'apps.socio',
     'apps.prestamo',
+    'apps.socio',
 ]
 
 THIRD_PARTY_APPS = [
     'django_extensions',
 ]
 
-INSTALLED_APPS = DJANGO_APPS + THIRD_PARTY_APPS + LOCAL_APPS
+INSTALLED_APPS = DJANGO_APPS + LOCAL_APPS + THIRD_PARTY_APPS
 
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
